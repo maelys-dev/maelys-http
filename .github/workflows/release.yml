@@ -19,7 +19,7 @@ permissions:
 
 jobs:
   release:
-    uses: maelys-dev/maelys-release/.github/workflows/release.yml@4421ebbdb72ddd4bd86f62775a9c3fc6c1c5c06c # v0.66.0
+    uses: maelys-dev/maelys-release/.github/workflows/release.yml@5e89baaeee8b23a424a8a3d91dadb9b825fd7dc2 # v0.68.0
     permissions:
       contents: write
       id-token: write
@@ -40,7 +40,7 @@ jobs:
   tap-libmaelys-http:
     needs: release
     if: needs.release.result == 'success'
-    uses: maelys-dev/maelys-release/.github/workflows/tap.yml@4421ebbdb72ddd4bd86f62775a9c3fc6c1c5c06c # v0.66.0
+    uses: maelys-dev/maelys-release/.github/workflows/tap.yml@5e89baaeee8b23a424a8a3d91dadb9b825fd7dc2 # v0.68.0
     permissions:
       contents: write
       id-token: write
